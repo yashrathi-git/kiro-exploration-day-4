@@ -1,0 +1,311 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Initialise project structure, tooling, and type definitions": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784268977130
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784268988839
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269315874
+      }
+    ],
+    "2.1 Implement `src/utils/time.ts`": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784268977196
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269321375
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269382308
+      }
+    ],
+    "3.1 Implement `ADD_TASK` handler in `src/state/reducer.ts`": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784268977232
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269321927
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269383140
+      }
+    ],
+    "4.1 Implement timer actions in `src/state/reducer.ts`": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784268977256
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269394842
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269493579
+      }
+    ],
+    "5. Checkpoint — reducer and utilities complete": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784268977277
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269517476
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269523442
+      }
+    ],
+    "6.1 Implement `src/state/selectors.ts`": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784268977298
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269395945
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269494442
+      }
+    ],
+    "7.1 Implement `src/storage/storage.ts`": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784268977323
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269597711
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269676130
+      }
+    ],
+    "8.1 Implement `src/timer/ticker.ts`": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784268977344
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269598417
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269676863
+      }
+    ],
+    "9.1 Create `index.html` with all required DOM landmarks": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784268977366
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269599142
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269677752
+      }
+    ],
+    "9.2 Implement `src/ui/render.ts`": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784268977388
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269684095
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269774303
+      }
+    ],
+    "10.1 Implement `src/ui/events.ts`": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784268977407
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269684925
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269775060
+      }
+    ],
+    "11.1 Implement `src/main.ts`": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784268977433
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269782377
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269855061
+      }
+    ],
+    "13. Final checkpoint — all tests pass": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784268977456
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269864867
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269991463
+      }
+    ],
+    "1. Project setup and core types": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269315912
+      }
+    ],
+    "2. Time utility functions": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269382333
+      }
+    ],
+    "3. Pure reducer — task management": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269383165
+      }
+    ],
+    "4. Pure reducer — timer and break logic": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269493611
+      }
+    ],
+    "6. Selectors": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269494478
+      }
+    ],
+    "7. Session storage": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269581434
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269676161
+      }
+    ],
+    "8. Timer ticker": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269582161
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269676887
+      }
+    ],
+    "9. DOM rendering": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269582962
+      },
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269774336
+      }
+    ],
+    "10. DOM event wiring": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269775086
+      }
+    ],
+    "11. Application entry point and integration": [
+      {
+        "executionId": "95f86efa-8320-4fe1-87aa-e52bfa8922b1",
+        "chatSessionId": "sess_abb8f7a0-816f-4f4b-86f8-f3f645bbcd20",
+        "timestamp": 1784269855091
+      }
+    ]
+  }
+}

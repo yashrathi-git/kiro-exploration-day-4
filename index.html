@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pomodoro Timer</title>
+  </head>
+  <body>
+    <!-- Storage unavailable banner -->
+    <div id="storage-unavailable-banner" style="display:none" role="alert" aria-live="polite">
+      Session persistence is not available. Your data will not be saved on refresh.
+    </div>
+
+    <main>
+      <h1>Pomodoro Timer</h1>
+
+      <!-- Task creation -->
+      <section aria-labelledby="task-section-heading">
+        <h2 id="task-section-heading">Tasks</h2>
+
+        <form id="task-form" novalidate>
+          <label for="task-input">Task name</label>
+          <input
+            type="text"
+            id="task-input"
+            name="task-input"
+            maxlength="100"
+            placeholder="Enter a task name"
+            autocomplete="off"
+            aria-describedby="validation-error"
+          />
+          <button type="submit">Add Task</button>
+        </form>
+
+        <!-- Validation error -->
+        <div id="validation-error" role="alert" aria-live="polite"></div>
+
+        <!-- Task list -->
+        <ul id="task-list" aria-label="Task list"></ul>
+      </section>
+
+      <!-- Timer -->
+      <section aria-labelledby="timer-section-heading">
+        <h2 id="timer-section-heading">Timer</h2>
+
+        <div aria-label="Active task">
+          <span id="active-task-name" aria-live="polite"></span>
+        </div>
+
+        <div id="timer-display" aria-live="off" aria-label="Time remaining">25:00</div>
+
+        <!-- Timer error -->
+        <div id="timer-error" role="alert" aria-live="polite"></div>
+
+        <div role="group" aria-label="Timer controls">
+          <button type="button" id="btn-start-pomodoro">Start Pomodoro</button>
+          <button type="button" id="btn-stop-timer">Stop Timer</button>
+        </div>
+
+        <!-- Break prompt (hidden by default) -->
+        <section id="break-prompt" style="display:none" aria-labelledby="break-prompt-heading" aria-live="polite">
+          <h3 id="break-prompt-heading">Time for a break!</h3>
+          <p>Would you like to take a break?</p>
+          <button type="button" id="btn-accept-break">Accept Break</button>
+          <button type="button" id="btn-decline-break">Decline Break</button>
+        </section>
+
+        <!-- Break complete notice (hidden by default) -->
+        <section id="break-complete-notice" style="display:none" aria-live="polite" aria-labelledby="break-complete-heading">
+          <h3 id="break-complete-heading">Break complete!</h3>
+          <p>Your break has ended. Ready to start the next Pomodoro?</p>
+          <button type="button" id="btn-dismiss-break-complete">Dismiss</button>
+        </section>
+      </section>
+
+      <!-- Completed log -->
+      <section aria-labelledby="log-section-heading">
+        <h2 id="log-section-heading">
+          Completed Pomodoros
+          <span id="completed-count" aria-label="Total completed Pomodoros">0</span>
+        </h2>
+
+        <ul id="completed-log" aria-label="Completed Pomodoro log"></ul>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "pomodoro-timer",
+  "version": "1.0.0",
+  "description": "Browser-based Pomodoro timer with TypeScript and vanilla DOM",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "vite",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.2",
+    "@vitest/coverage-v8": "1.6.0",
+    "jsdom": "24.1.0",
+    "typescript": "5.4.5",
+    "vite": "5.3.1",
+    "vitest": "1.6.0"
+  },
+  "dependencies": {
+    "fast-check": "3.19.0",
+    "nanoid": "5.0.7"
+  }
+}
